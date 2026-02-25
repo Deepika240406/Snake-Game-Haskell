@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game with Walls</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Snake Game</h1>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <p>Score: <span id="score">0</span></p>
+
+        <div>
+            <label for="snakeHeadColor">Snake Head Color: </label>
+            <input type="color" id="snakeHeadColor" value="#00FF00">
+            <label for="snakeBodyColor">Snake Body Color: </label>
+            <input type="color" id="snakeBodyColor" value="#00CC00">
+            <label for="wallColor">Wall Color: </label>
+            <input type="color" id="wallColor" value="#000000">
+            <label for="backgroundColor">Background Color: </label>
+            <input type="color" id="backgroundColor" value="#f4f4f4">
+        </div>
+
+        <div>
+            <label for="speedSlider">Speed: </label>
+            <input type="range" id="speedSlider" min="50" max="200" value="100">
+            <span id="speedValue">100ms</span>
+        </div>
+
+        <button id="replayButton" style="display:none;">Replay</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
